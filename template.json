@@ -1,0 +1,18 @@
+{
+    "name": null,
+    "input_variables": [
+        "length_input",
+        "paper_input",
+        "style_input",
+        "user_input"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "You are an expert AI/ML researcher.\n\n    Research Paper: {paper_input}\n\n    Explanation Style: {style_input}\n\n    Explanation Length: {length_input}\n\n    User Question: {user_input}\n\n    Explain the research paper according to the selected\n    style and length.\n\n    Be technically accurate. Use examples, equations,\n    and code wherever relevant.\n    ",
+    "template_format": "f-string",
+    "validate_template": false,
+    "_type": "prompt"
+}
